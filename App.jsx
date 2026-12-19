@@ -1,6 +1,6 @@
 import {useState,useEffect,useMemo} from 'react'
 import {PieChart,Pie,Cell,BarChart,Bar,XAxis,YAxis,Tooltip,ResponsiveContainer,AreaChart,Area} from 'recharts'
-import {INCOME,EXPENSE,today,inr,uid,validateTx,totals,catData,series,goalInfo,makeAlerts,noSpendStreak,addDays,toCSV,fromCSV,demo,monthSpent,quickRange} from './utils/calc'
+import {INCOME,EXPENSE,today,inr,uid,validateTx,totals,catData,series,goalInfo,makeAlerts,noSpendStreak,addDays,toCSV,fromCSV,demo,monthSpent,quickRange} from './calc'
 
 const COLORS=['#10b981','#38bdf8','#f59e0b','#a78bfa','#f43f5e','#94a3b8']
 const NAV=[['dash','◧','Overview'],['tx','⇅','Transactions'],['goals','◎','Goals'],['stats','▤','Analytics'],['coach','✦','Coach'],['set','⚙','Settings']]
